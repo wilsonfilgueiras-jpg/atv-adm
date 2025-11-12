@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oratória &amp; Postura Profissional - Domine a Arte de Falar em Público</title>
+    <style>
+        :root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Background color tokens (Light Mode) */
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  /* Semantic Color Tokens (Light Mode) */
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  /* Common style patterns */
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --status-bg-opacity: 0.15;
+  --status-border-opacity: 0.25;
+
+  /* RGB versions for opacity control */
+  --color-success-rgb: 33, 128, 141;
+  --color-error-rgb: 192, 21, 47;
+  --color-warning-rgb: 168, 75, 47;
+  --color-info-rgb: 98, 108, 113;
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04),
+    0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04),
+    0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.03);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+    --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    --color-select-caret: rgba(var(--color-gray-200-rgb), 0.8);
+
+    --color-success-rgb: var(--color-teal-300-rgb);
+    --color-error-rgb: var(--color-red-400-rgb);
+    --color-warning-rgb: var(--color-orange-400-rgb);
+    --color-info-rgb: var(--color-gray-300-rgb);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2')
+    format('woff2');
+}
+
+html {
+  font-size: var(--font-size-base);
+  font-family: var(--font-family-base);
+  line-height: var(--line-height-normal);
+  color: var(--color-text);
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom styles for the page */
+.hero {
+  background: var(--color-bg-1);
+  padding: 60px 24px;
+  text-align: center;
+  border-bottom: 3px solid var(--color-primary);
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 16px;
+  color: var(--color-text);
+}
+
+.hero p {
+  font-size: var(--font-size-xl);
+  color: var(--color-text-secondary);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 48px 0;
+}
+
+.section-title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 24px;
+  color: var(--color-text);
+  text-align: center;
+}
+
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-card-border);
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.card-highlight {
+  border-left: 4px solid var(--color-primary);
+  background: var(--color-bg-3);
+}
+
+.card-warning {
+  border-left: 4px solid var(--color-warning);
+  background: var(--color-bg-2);
+}
+
+.card-info {
+  border-left: 4px solid var(--color-info);
+  background: var(--color-bg-8);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.image-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.image-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--duration-normal) var(--ease-standard);
+}
+
+.image-card:hover img {
+  transform: scale(1.05);
+}
+
+.image-caption {
+  padding: 16px;
+  background: var(--color-surface);
+  border-top: 2px solid var(--color-primary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+}
+
+.tip-box {
+  background: var(--color-bg-5);
+  padding: 20px;
+  border-radius: var(--radius-base);
+  margin: 16px 0;
+  border-left: 4px solid var(--color-primary);
+}
+
+.tip-box h4 {
+  margin: 0 0 12px 0;
+  color: var(--color-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}
+
+.tip-box ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.tip-box li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.icon-list {
+  list-style: none;
+  padding: 0;
+}
+
+.icon-list li {
+  padding: 12px 0;
+  padding-left: 32px;
+  position: relative;
+  font-size: var(--font-size-lg);
+}
+
+.icon-list li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+  font-size: 20px;
+}
+
+.quiz-container {
+  background: var(--color-bg-7);
+  padding: 48px 32px;
+  border-radius: var(--radius-lg);
+  margin-top: 48px;
+  border: 2px solid var(--color-primary);
+}
+
+.quiz-title {
+  text-align: center;
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 32px;
+  color: var(--color-text);
+}
+
+.question-card {
+  background: var(--color-surface);
+  padding: 24px;
+  border-radius: var(--radius-base);
+  margin-bottom: 24px;
+  border: 1px solid var(--color-card-border);
+}
+
+.question-text {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: 16px;
+  color: var(--color-text);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option-btn {
+  background: var(--color-secondary);
+  border: 2px solid var(--color-border);
+  padding: 16px 20px;
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  text-align: left;
+  font-size: var(--font-size-base);
+  transition: all var(--duration-fast) var(--ease-standard);
+  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+}
+
+.option-btn:hover {
+  background: var(--color-secondary-hover);
+  border-color: var(--color-primary);
+  transform: translateX(4px);
+}
+
+.option-btn.correct {
+  background: rgba(var(--color-success-rgb), 0.2);
+  border-color: var(--color-success);
+  color: var(--color-success);
+  font-weight: var(--font-weight-bold);
+}
+
+.option-btn.incorrect {
+  background: rgba(var(--color-error-rgb), 0.2);
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.feedback {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  display: none;
+}
+
+.feedback.show {
+  display: block;
+}
+
+.feedback.correct {
+  background: rgba(var(--color-success-rgb), 0.15);
+  border: 1px solid var(--color-success);
+  color: var(--color-success);
+}
+
+.feedback.incorrect {
+  background: rgba(var(--color-error-rgb), 0.15);
+  border: 1px solid var(--color-error);
+  color: var(--color-error);
+}
+
+.score-display {
+  text-align: center;
+  margin-top: 32px;
+  padding: 24px;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-primary);
+  display: none;
+}
+
+.score-display.show {
+  display: block;
+}
+
+.score-display h3 {
+  font-size: var(--font-size-2xl);
+  margin-bottom: 12px;
+  color: var(--color-text);
+}
+
+.score-number {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin: 16px 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) var(--space-24);
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-standard);
+  border: none;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero h1 {
+    font-size: 32px;
+  }
+  
+  .hero p {
+    font-size: var(--font-size-base);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-2xl);
+  }
+}
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>🎤 Oratória &amp; Postura Profissional</h1>
+        <p>Domine a arte de falar em público e se destaque no mercado de trabalho com comunicação eficaz e postura impecável!</p>
+    </div>
+
+    <div class="container">
+        <!-- Section 1: O que é Oratória -->
+        <section class="section">
+            <h2 class="section-title">🗣️ O que é Oratória e Por Que Ela é Essencial?</h2>
+            
+            <div class="card card-highlight">
+                <h3>A Arte de Falar em Público</h3>
+                <p><strong>Oratória</strong> é a habilidade de comunicar ideias de forma clara, persuasiva e envolvente para uma plateia. Ela vai muito além de simplesmente falar — trata-se de conquistar a atenção, transmitir confiança e inspirar ação.</p>
+                
+                <p style="margin-top: 20px;"><strong>Por que a oratória é fundamental para sua carreira?</strong></p>
+                <ul class="icon-list">
+                    <li>Aumenta suas chances de promoção e reconhecimento profissional</li>
+                    <li>Fortalece sua liderança e capacidade de influenciar pessoas</li>
+                    <li>Melhora a comunicação em reuniões, apresentações e negociações</li>
+                    <li>Desenvolve autoconfiança e diminui o medo de falar em público</li>
+                    <li>Diferencia você da concorrência no mercado de trabalho</li>
+                </ul>
+            </div>
+
+            <div class="grid-2">
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1762973998/search_images/820e3ea71a4c8920a11ab5e4e9c3dfbea80bdc50.jpg" alt="Orador apresentando para grande plateia">
+                    <div class="image-caption">Oratória eficaz: conquistando a atenção da plateia</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1762973998/search_images/3bd14467eb211ecd0a606dade4dcee4969b624da.jpg" alt="Mulher apresentando com linguagem corporal positiva">
+                    <div class="image-caption">Linguagem corporal positiva durante apresentação</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Técnicas de Oratória -->
+        <section class="section">
+            <h2 class="section-title">🎯 Técnicas Práticas para Melhorar sua Oratória</h2>
+            
+            <div class="grid-3">
+                <div class="card card-info">
+                    <h3>📝 Estrutura do Discurso</h3>
+                    <p><strong>Introdução:</strong> Capture a atenção com uma história, pergunta ou dado impactante.</p>
+                    <p><strong>Desenvolvimento:</strong> Apresente seus argumentos de forma lógica e organizada.</p>
+                    <p><strong>Conclusão:</strong> Reforce a mensagem principal e inspire ação.</p>
+                </div>
+
+                <div class="card card-info">
+                    <h3>🎭 Storytelling</h3>
+                    <p>Contar histórias é a forma mais poderosa de conectar-se com a audiência. Use exemplos reais, metáforas e crie narrativas que gerem emoção e identificação.</p>
+                    <p style="margin-top: 12px;"><strong>Dica:</strong> Pessoas se lembram 22 vezes mais de histórias do que de dados isolados!</p>
+                </div>
+
+                <div class="card card-info">
+                    <h3>🗣️ Dicção e Articulação</h3>
+                    <p>Pronuncie as palavras com clareza. Pratique trava-línguas, leia em voz alta e grave suas falas para identificar vícios de linguagem.</p>
+                    <p style="margin-top: 12px;"><strong>Exemplo:</strong> "O rato roeu a roupa do rei de Roma"</p>
+                </div>
+            </div>
+
+            <div class="tip-box">
+                <h4>💨 Respiração e Controle Vocal</h4>
+                <ul>
+                    <li><strong>Respire pelo diafragma:</strong> Inspire profundamente pelo nariz, expandindo a barriga (não o peito)</li>
+                    <li><strong>Faça pausas estratégicas:</strong> Use o silêncio para dar ênfase e permitir que a plateia absorva a informação</li>
+                    <li><strong>Varie o tom de voz:</strong> Evite monotonia alternando entre grave e agudo conforme o contexto</li>
+                    <li><strong>Controle o ritmo:</strong> Não fale rápido demais nem devagar demais — encontre o equilíbrio</li>
+                </ul>
+            </div>
+
+            <div class="card card-warning">
+                <h3>⚡ Preparação é Tudo!</h3>
+                <p>Grandes oradores não improvisam — eles se preparam intensamente:</p>
+                <ul style="margin-top: 12px; line-height: 1.8;">
+                    <li>🔍 Conheça profundamente o tema e seu público</li>
+                    <li>📊 Organize o conteúdo com começo, meio e fim</li>
+                    <li>🎤 Ensaie em voz alta múltiplas vezes</li>
+                    <li>⏱️ Controle o tempo da apresentação</li>
+                    <li>❓ Antecipe possíveis perguntas e prepare respostas</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 3: Postura Profissional -->
+        <section class="section">
+            <h2 class="section-title">👔 Postura Profissional: O Que É e Como Desenvolver</h2>
+            
+            <div class="card card-highlight">
+                <h3>Definição de Postura Profissional</h3>
+                <p><strong>Postura profissional</strong> é o conjunto de atitudes, comportamentos e aparência que demonstram profissionalismo, ética e respeito no ambiente de trabalho. Ela reflete sua seriedade, comprometimento e capacidade de interagir adequadamente em contextos corporativos e acadêmicos.</p>
+            </div>
+
+            <div class="grid-2">
+                <div>
+                    <div class="tip-box">
+                        <h4>✅ Atitudes Positivas</h4>
+                        <ul>
+                            <li><strong>Pontualidade:</strong> Respeite horários de reuniões e compromissos</li>
+                            <li><strong>Responsabilidade:</strong> Cumpra prazos e assuma suas tarefas</li>
+                            <li><strong>Proatividade:</strong> Antecipe problemas e ofereça soluções</li>
+                            <li><strong>Ética:</strong> Aja com integridade e honestidade</li>
+                            <li><strong>Respeito:</strong> Trate colegas e superiores com cordialidade</li>
+                            <li><strong>Adaptabilidade:</strong> Seja flexível diante de mudanças</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1762973998/search_images/9e17e40e04433e1721e62889902e1f81d298a562.jpg" alt="Postura profissional em escritório moderno">
+                    <div class="image-caption">Postura profissional no ambiente corporativo</div>
+                </div>
+            </div>
+
+            <div class="card card-warning" style="margin-top: 24px;">
+                <h3>⚠️ Evite Estas Atitudes!</h3>
+                <ul style="line-height: 1.8;">
+                    <li>❌ Usar gírias excessivas ou linguagem inadequada</li>
+                    <li>❌ Falar mal de colegas ou da empresa</li>
+                    <li>❌ Descuidar da aparência pessoal</li>
+                    <li>❌ Usar excessivamente o celular durante o expediente</li>
+                    <li>❌ Faltar com respeito ou ser arrogante</li>
+                    <li>❌ Chegar atrasado constantemente</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 4: Linguagem Corporal -->
+        <section class="section">
+            <h2 class="section-title">💪 Linguagem Corporal: Seu Corpo Também Fala!</h2>
+            
+            <div class="card card-highlight">
+                <p style="font-size: var(--font-size-lg); margin-bottom: 0;">Estudos mostram que <strong>até 93% da comunicação é não-verbal</strong> — ou seja, seu corpo transmite mais do que suas palavras! Dominar a linguagem corporal é essencial para transmitir confiança, credibilidade e autenticidade.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1762973998/search_images/4f050d1b3b715a141dc169c717640584b464e943.jpg" alt="Plateia assistindo orador confiante">
+                    <div class="image-caption">Conexão visual com a plateia</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1762973999/search_images/3c00553a395946f58c3ec9260d6130f7190135b2.jpg" alt="Posturas e gestos profissionais">
+                    <div class="image-caption">Diferentes posturas profissionais</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1762973998/search_images/c8687374323dfa5b2224befb8125f84fad65d4a7.jpg" alt="Postura ergonômica correta">
+                    <div class="image-caption">Postura ergonômica ideal</div>
+                </div>
+            </div>
+
+            <div class="grid-2" style="margin-top: 32px;">
+                <div class="tip-box">
+                    <h4>👁️ Contato Visual</h4>
+                    <ul>
+                        <li>Olhe diretamente nos olhos das pessoas ao falar</li>
+                        <li>Distribua o olhar por toda a plateia (não foque em uma pessoa só)</li>
+                        <li>Mantenha contato visual por 3-5 segundos antes de mudar</li>
+                        <li>Evite olhar para o chão, teto ou suas anotações constantemente</li>
+                    </ul>
+                </div>
+
+                <div class="tip-box">
+                    <h4>🙌 Gestos e Expressões</h4>
+                    <ul>
+                        <li><strong>Gestos de abertura:</strong> Braços abertos transmitem receptividade</li>
+                        <li><strong>Mãos na altura do peito:</strong> Passam autoridade e confiança</li>
+                        <li><strong>Evite braços cruzados:</strong> Sinalizam defensividade</li>
+                        <li><strong>Sorria naturalmente:</strong> Cria conexão emocional</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tip-box" style="margin-top: 24px;">
+                <h4>🧍 Postura Corporal</h4>
+                <ul>
+                    <li><strong>Mantenha a coluna ereta:</strong> Demonstra confiança e autoridade</li>
+                    <li><strong>Ombros relaxados e para trás:</strong> Evita aparência de insegurança</li>
+                    <li><strong>Pés afastados na largura dos ombros:</strong> Postura estável e equilibrada</li>
+                    <li><strong>Movimente-se com propósito:</strong> Use o espaço, mas evite ficar andando nervosamente</li>
+                    <li><strong>Evite balançar o corpo:</strong> Isso transmite ansiedade</li>
+                </ul>
+            </div>
+
+            <div class="card card-info" style="margin-top: 24px;">
+                <h3>🎵 Tom de Voz</h3>
+                <p><strong>Seu tom de voz influencia como sua mensagem é recebida:</strong></p>
+                <ul style="margin-top: 12px; line-height: 1.8;">
+                    <li>📢 <strong>Volume adequado:</strong> Alto o suficiente para todos ouvirem, mas sem gritar</li>
+                    <li>🎼 <strong>Variação tonal:</strong> Alterne entre grave e agudo para manter interesse</li>
+                    <li>⏸️ <strong>Pausas estratégicas:</strong> Use silêncios para dar ênfase</li>
+                    <li>🚀 <strong>Energia e entusiasmo:</strong> Demonstre paixão pelo que está falando</li>
+                    <li>🎯 <strong>Clareza:</strong> Articule bem cada palavra</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 5: Exercícios Práticos -->
+        <section class="section">
+            <h2 class="section-title">🏋️ Exercícios Práticos e Dicas Contra o Nervosismo</h2>
+            
+            <div class="grid-2">
+                <div class="card card-warning">
+                    <h3>🪞 Treino no Espelho</h3>
+                    <p>Pratique seu discurso em frente ao espelho observando:</p>
+                    <ul style="margin-top: 12px;">
+                        <li>Suas expressões faciais</li>
+                        <li>Gestos e movimentos das mãos</li>
+                        <li>Postura corporal</li>
+                        <li>Vícios de linguagem ("né", "tipo", "hmmm")</li>
+                    </ul>
+                    <p style="margin-top: 16px; font-weight: 500;">Faça isso diariamente por 10-15 minutos!</p>
+                </div>
+
+                <div class="card card-warning">
+                    <h3>📱 Grave-se Apresentando</h3>
+                    <p>Use seu celular para gravar apresentações e analise:</p>
+                    <ul style="margin-top: 12px;">
+                        <li>Sua dicção e clareza</li>
+                        <li>Tom de voz e ritmo</li>
+                        <li>Linguagem corporal</li>
+                        <li>Tempo de apresentação</li>
+                    </ul>
+                    <p style="margin-top: 16px; font-weight: 500;">A autocrítica construtiva acelera seu progresso!</p>
+                </div>
+            </div>
+
+            <div class="tip-box" style="margin-top: 24px;">
+                <h4>🧘 Controle do Nervosismo</h4>
+                <p style="margin-bottom: 12px;">Sentir nervosismo ao falar em público é normal! Use estas técnicas:</p>
+                <ul>
+                    <li><strong>Respiração profunda:</strong> Antes de começar, respire fundo 3 vezes pelo nariz e solte pela boca</li>
+                    <li><strong>Visualização positiva:</strong> Imagine-se tendo sucesso na apresentação</li>
+                    <li><strong>Poses de poder:</strong> Fique 2 minutos em postura expansiva antes de apresentar (aumenta testosterona e confiança)</li>
+                    <li><strong>Prepare-se excessivamente:</strong> Quanto mais você souber, menos nervoso ficará</li>
+                    <li><strong>Chegue cedo:</strong> Familiarize-se com o ambiente e equipamentos</li>
+                    <li><strong>Transforme nervosismo em energia:</strong> Use a adrenalina a seu favor</li>
+                    <li><strong>Foque na mensagem, não em você:</strong> Pense em como vai ajudar a plateia</li>
+                </ul>
+            </div>
+
+            <div class="grid-2" style="margin-top: 24px;">
+                <div class="card card-info">
+                    <h3>💪 Exercício de Dicção</h3>
+                    <p><strong>Pratique estes trava-línguas diariamente:</strong></p>
+                    <ul style="margin-top: 12px; line-height: 1.8;">
+                        <li>"O tempo perguntou ao tempo quanto tempo o tempo tem"</li>
+                        <li>"Três pratos de trigo para três tigres tristes"</li>
+                        <li>"A aranha arranha a rã, a rã arranha a aranha"</li>
+                    </ul>
+                </div>
+
+                <div class="card card-info">
+                    <h3>🎯 Exercício de Improvisação</h3>
+                    <p><strong>Escolha um objeto aleatório e fale sobre ele por 2 minutos sem parar.</strong></p>
+                    <p style="margin-top: 12px;">Isso desenvolve:</p>
+                    <ul style="margin-top: 8px;">
+                        <li>Raciocínio rápido</li>
+                        <li>Criatividade</li>
+                        <li>Fluência verbal</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quiz Section -->
+        <section class="section">
+            <div class="quiz-container">
+                <h2 class="quiz-title">🎓 Quiz Interativo: Teste Seus Conhecimentos!</h2>
+                <p style="text-align: center; font-size: var(--font-size-lg); margin-bottom: 32px; color: var(--color-text-secondary);">Responda às perguntas abaixo e receba feedback instantâneo sobre seu aprendizado!</p>
+                
+                <!-- Question 1 -->
+                <div class="question-card" id="q1">
+                    <div class="question-text">1. Qual elemento NÃO faz parte da postura profissional?</div>
+                    <div class="options">
+                        <button class="option-btn" onclick="checkAnswer(1, 0, 'a) Pontualidade')">a) Pontualidade</button>
+                        <button class="option-btn" onclick="checkAnswer(1, 1, 'b) Aparência')">b) Aparência</button>
+                        <button class="option-btn" onclick="checkAnswer(1, 2, 'c) Gírias no trabalho')">c) Gírias no trabalho</button>
+                        <button class="option-btn" onclick="checkAnswer(1, 3, 'd) Responsabilidade')">d) Responsabilidade</button>
+                    </div>
+                    <div class="feedback" id="feedback1"></div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-card" id="q2">
+                    <div class="question-text">2. Qual é uma técnica para melhorar sua oratória?</div>
+                    <div class="options">
+                        <button class="option-btn" onclick="checkAnswer(2, 0, 'a) Fugir da plateia')">a) Fugir da plateia</button>
+                        <button class="option-btn" onclick="checkAnswer(2, 1, 'b) Falar rápido demais')">b) Falar rápido demais</button>
+                        <button class="option-btn" onclick="checkAnswer(2, 2, 'c) Treinar no espelho')">c) Treinar no espelho</button>
+                        <button class="option-btn" onclick="checkAnswer(2, 3, 'd) Esquecer o conteúdo')">d) Esquecer o conteúdo</button>
+                    </div>
+                    <div class="feedback" id="feedback2"></div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-card" id="q3">
+                    <div class="question-text">3. O que caracteriza uma linguagem corporal positiva?</div>
+                    <div class="options">
+                        <button class="option-btn" onclick="checkAnswer(3, 0, 'a) Postura curvada')">a) Postura curvada</button>
+                        <button class="option-btn" onclick="checkAnswer(3, 1, 'b) Olhar evasivo')">b) Olhar evasivo</button>
+                        <button class="option-btn" onclick="checkAnswer(3, 2, 'c) Gestos de abertura')">c) Gestos de abertura</button>
+                        <button class="option-btn" onclick="checkAnswer(3, 3, 'd) Falar de costas')">d) Falar de costas</button>
+                    </div>
+                    <div class="feedback" id="feedback3"></div>
+                </div>
+
+                <!-- Score Display -->
+                <div class="score-display" id="scoreDisplay">
+                    <h3>🎉 Resultado Final</h3>
+                    <div class="score-number" id="scoreNumber">0/3</div>
+                    <p id="scoreMessage" style="font-size: var(--font-size-lg); color: var(--color-text-secondary);"></p>
+                    <button class="btn btn-primary" onclick="resetQuiz()" style="margin-top: 16px;">🔄 Refazer Quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <section class="section" style="text-align: center; padding-bottom: 48px;">
+            <div class="card card-highlight">
+                <h3 style="font-size: var(--font-size-2xl); margin-bottom: 16px;">🚀 Continue Praticando!</h3>
+                <p style="font-size: var(--font-size-lg);">A oratória e a postura profissional são habilidades que se desenvolvem com prática constante. Dedique-se diariamente e você verá resultados incríveis na sua carreira!</p>
+                <p style="margin-top: 20px; font-weight: var(--font-weight-bold); color: var(--color-primary); font-size: var(--font-size-xl);">Seu sucesso começa com uma boa comunicação! 💼✨</p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Quiz data
+        const quizData = [
+            {
+                correct: 2,
+                explanation: "Usar gírias compromete a postura profissional, pois demonstra falta de adequação ao ambiente."
+            },
+            {
+                correct: 2,
+                explanation: "Treinar no espelho permite perceber vícios de linguagem, postura e desenvolver autoconfiança."
+            },
+            {
+                correct: 2,
+                explanation: "Gestos de abertura comunicam receptividade, segurança e criam conexão com o público."
+            }
+        ];
+
+        let score = 0;
+        let answeredQuestions = 0;
+
+        function checkAnswer(questionNum, selectedOption, selectedText) {
+            const questionData = quizData[questionNum - 1];
+            const feedback = document.getElementById(`feedback${questionNum}`);
+            const buttons = document.querySelectorAll(`#q${questionNum} .option-btn`);
+            
+            // Disable all buttons for this question
+            buttons.forEach(btn => btn.disabled = true);
+            
+            // Check if answer is correct
+            const isCorrect = selectedOption === questionData.correct;
+            
+            // Mark the selected button
+            buttons[selectedOption].classList.add(isCorrect ? 'correct' : 'incorrect');
+            
+            // If incorrect, also highlight the correct answer
+            if (!isCorrect) {
+                buttons[questionData.correct].classList.add('correct');
+            }
+            
+            // Show feedback
+            feedback.className = 'feedback show ' + (isCorrect ? 'correct' : 'incorrect');
+            feedback.innerHTML = `
+                <strong>${isCorrect ? '✅ Correto!' : '❌ Incorreto!'}</strong><br>
+                ${questionData.explanation}
+            `;
+            
+            // Update score
+            if (isCorrect) {
+                score++;
+            }
+            answeredQuestions++;
+            
+            // If all questions answered, show final score
+            if (answeredQuestions === quizData.length) {
+                setTimeout(showFinalScore, 1000);
+            }
+        }
+
+        function showFinalScore() {
+            const scoreDisplay = document.getElementById('scoreDisplay');
+            const scoreNumber = document.getElementById('scoreNumber');
+            const scoreMessage = document.getElementById('scoreMessage');
+            
+            scoreNumber.textContent = `${score}/${quizData.length}`;
+            
+            let message = '';
+            const percentage = (score / quizData.length) * 100;
+            
+            if (percentage === 100) {
+                message = '🏆 Perfeito! Você domina oratória e postura profissional!';
+            } else if (percentage >= 66) {
+                message = '👏 Muito bom! Você está no caminho certo!';
+            } else if (percentage >= 33) {
+                message = '📚 Bom começo! Revise o conteúdo para melhorar.';
+            } else {
+                message = '💪 Continue estudando! A prática leva à perfeição.';
+            }
+            
+            scoreMessage.textContent = message;
+            scoreDisplay.classList.add('show');
+            
+            // Scroll to score
+            scoreDisplay.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function resetQuiz() {
+            // Reset score
+            score = 0;
+            answeredQuestions = 0;
+            
+            // Reset all questions
+            for (let i = 1; i <= quizData.length; i++) {
+                const buttons = document.querySelectorAll(`#q${i} .option-btn`);
+                buttons.forEach(btn => {
+                    btn.disabled = false;
+                    btn.classList.remove('correct', 'incorrect');
+                });
+                
+                const feedback = document.getElementById(`feedback${i}`);
+                feedback.classList.remove('show', 'correct', 'incorrect');
+                feedback.innerHTML = '';
+            }
+            
+            // Hide score display
+            document.getElementById('scoreDisplay').classList.remove('show');
+            
+            // Scroll to quiz top
+            document.querySelector('.quiz-container').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
